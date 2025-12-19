@@ -1,0 +1,321 @@
+/**
+ * Surface-AI Component Styles
+ *
+ * Import this file in your Tailwind CSS configuration or main styles:
+ * @import 'surface-ai/styles/components.css';
+ *
+ * Or in your layout/app file:
+ * import 'surface-ai/styles/components.css';
+ */
+
+/* Base component layer */
+@layer components {
+  /* Layout Components */
+  .aiui-row {
+    @apply flex flex-row;
+  }
+
+  .aiui-column {
+    @apply flex flex-col;
+  }
+
+  .aiui-card {
+    @apply rounded-lg bg-white;
+  }
+
+  .aiui-card-default {
+    @apply border border-gray-200;
+  }
+
+  .aiui-card-outlined {
+    @apply border-2 border-gray-300;
+  }
+
+  .aiui-card-elevated {
+    @apply shadow-lg;
+  }
+
+  .aiui-list {
+    @apply flex;
+  }
+
+  .aiui-list-vertical {
+    @apply flex-col;
+  }
+
+  .aiui-list-horizontal {
+    @apply flex-row;
+  }
+
+  .aiui-divider {
+    @apply bg-gray-200;
+  }
+
+  .aiui-divider-horizontal {
+    @apply h-px w-full;
+  }
+
+  .aiui-divider-vertical {
+    @apply w-px h-full;
+  }
+
+  /* Text Components */
+  .aiui-text {
+    @apply text-gray-900;
+  }
+
+  .aiui-text-h1 {
+    @apply text-4xl font-bold;
+  }
+
+  .aiui-text-h2 {
+    @apply text-3xl font-bold;
+  }
+
+  .aiui-text-h3 {
+    @apply text-2xl font-semibold;
+  }
+
+  .aiui-text-h4 {
+    @apply text-xl font-semibold;
+  }
+
+  .aiui-text-body {
+    @apply text-base;
+  }
+
+  .aiui-text-caption {
+    @apply text-sm text-gray-600;
+  }
+
+  .aiui-text-code {
+    @apply font-mono text-sm bg-gray-100 px-1 py-0.5 rounded;
+  }
+
+  /* Badge */
+  .aiui-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .aiui-badge-default {
+    @apply bg-gray-100 text-gray-800;
+  }
+
+  .aiui-badge-primary {
+    @apply bg-blue-100 text-blue-800;
+  }
+
+  .aiui-badge-success {
+    @apply bg-green-100 text-green-800;
+  }
+
+  .aiui-badge-warning {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+
+  .aiui-badge-error {
+    @apply bg-red-100 text-red-800;
+  }
+
+  .aiui-badge-outline {
+    @apply bg-transparent border border-current;
+  }
+
+  /* Button Components */
+  .aiui-button {
+    @apply inline-flex items-center justify-center rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50;
+  }
+
+  .aiui-button-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700 focus-visible:ring-blue-600;
+  }
+
+  .aiui-button-secondary {
+    @apply bg-gray-100 text-gray-900 hover:bg-gray-200 focus-visible:ring-gray-500;
+  }
+
+  .aiui-button-outline {
+    @apply border border-gray-300 bg-transparent hover:bg-gray-50 focus-visible:ring-gray-500;
+  }
+
+  .aiui-button-ghost {
+    @apply bg-transparent hover:bg-gray-100 focus-visible:ring-gray-500;
+  }
+
+  .aiui-button-danger {
+    @apply bg-red-600 text-white hover:bg-red-700 focus-visible:ring-red-600;
+  }
+
+  .aiui-button-sm {
+    @apply h-8 px-3 text-sm;
+  }
+
+  .aiui-button-md {
+    @apply h-10 px-4 text-sm;
+  }
+
+  .aiui-button-lg {
+    @apply h-12 px-6 text-base;
+  }
+
+  /* Input Components */
+  .aiui-input {
+    @apply flex w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-sm placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .aiui-input-error {
+    @apply border-red-500 focus:ring-red-500;
+  }
+
+  .aiui-textarea {
+    @apply flex w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-sm placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:cursor-not-allowed disabled:opacity-50 resize-y;
+  }
+
+  .aiui-label {
+    @apply block text-sm font-medium text-gray-700 mb-1;
+  }
+
+  .aiui-error-text {
+    @apply text-sm text-red-600 mt-1;
+  }
+
+  /* Select */
+  .aiui-select {
+    @apply flex w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  /* Checkbox */
+  .aiui-checkbox {
+    @apply h-4 w-4 rounded border-gray-300 text-blue-600 focus:ring-blue-500;
+  }
+
+  .aiui-checkbox-label {
+    @apply ml-2 text-sm text-gray-700;
+  }
+
+  /* Radio Group */
+  .aiui-radio {
+    @apply h-4 w-4 border-gray-300 text-blue-600 focus:ring-blue-500;
+  }
+
+  .aiui-radio-label {
+    @apply ml-2 text-sm text-gray-700;
+  }
+
+  /* Alert */
+  .aiui-alert {
+    @apply p-4 rounded-lg;
+  }
+
+  .aiui-alert-info {
+    @apply bg-blue-50 border border-blue-200 text-blue-800;
+  }
+
+  .aiui-alert-success {
+    @apply bg-green-50 border border-green-200 text-green-800;
+  }
+
+  .aiui-alert-warning {
+    @apply bg-yellow-50 border border-yellow-200 text-yellow-800;
+  }
+
+  .aiui-alert-error {
+    @apply bg-red-50 border border-red-200 text-red-800;
+  }
+
+  .aiui-alert-title {
+    @apply font-semibold mb-1;
+  }
+
+  /* Progress */
+  .aiui-progress {
+    @apply w-full bg-gray-200 rounded-full overflow-hidden;
+  }
+
+  .aiui-progress-bar {
+    @apply h-full transition-all duration-300 ease-out;
+  }
+
+  .aiui-progress-default {
+    @apply bg-blue-600;
+  }
+
+  .aiui-progress-success {
+    @apply bg-green-600;
+  }
+
+  .aiui-progress-warning {
+    @apply bg-yellow-500;
+  }
+
+  .aiui-progress-error {
+    @apply bg-red-600;
+  }
+
+  .aiui-progress-sm {
+    @apply h-1;
+  }
+
+  .aiui-progress-md {
+    @apply h-2;
+  }
+
+  .aiui-progress-lg {
+    @apply h-4;
+  }
+
+  /* Skeleton */
+  .aiui-skeleton {
+    @apply animate-pulse bg-gray-200;
+  }
+
+  .aiui-skeleton-text {
+    @apply h-4 rounded;
+  }
+
+  .aiui-skeleton-circular {
+    @apply rounded-full;
+  }
+
+  .aiui-skeleton-rectangular {
+    @apply rounded;
+  }
+
+  /* Modal */
+  .aiui-modal-overlay {
+    @apply fixed inset-0 bg-black/50 z-50;
+  }
+
+  .aiui-modal-content {
+    @apply fixed left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-50 bg-white rounded-lg shadow-xl max-w-lg w-full max-h-[85vh] overflow-auto;
+  }
+
+  .aiui-modal-header {
+    @apply flex items-center justify-between p-4 border-b;
+  }
+
+  .aiui-modal-title {
+    @apply text-lg font-semibold;
+  }
+
+  .aiui-modal-close {
+    @apply text-gray-400 hover:text-gray-600;
+  }
+
+  .aiui-modal-body {
+    @apply p-4;
+  }
+
+  /* Image */
+  .aiui-image {
+    @apply max-w-full;
+  }
+
+  .aiui-image-rounded {
+    @apply rounded-lg;
+  }
+
+  .aiui-image-circle {
+    @apply rounded-full;
+  }
+}
